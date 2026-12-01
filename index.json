@@ -2,9 +2,169 @@
  "part": 6,
  "repo": "gba-roms-cn-06",
  "totalParts": 8,
- "count": 77,
- "totalBytes": 906252970,
+ "count": 93,
+ "totalBytes": 1006882585,
  "games": [
+  {
+   "id": "the-legend-of-zelda-a-link-to-the-past-and-four-swords",
+   "title": "塞尔达传说：众神的三角力量与四人之剑",
+   "file": "the-legend-of-zelda-a-link-to-the-past-and-four-swords.zip",
+   "sortOrder": 22,
+   "sha256": "36cde47ee2a8e8e2072369fd23df7c5c005d94972a68dd20ac736c1033042aff",
+   "size": 8388608,
+   "zipSize": 3550842,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110759-ed63243f3f1d.jpg"
+  },
+  {
+   "id": "advance-wars",
+   "title": "高级战争",
+   "file": "advance-wars.zip",
+   "sortOrder": 43,
+   "sha256": "bac8f080378d92107ec802fe6725a92c698e91a5eec47f763ff128f0bba45d18",
+   "size": 4949819,
+   "zipSize": 2540882,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111817-0a7319676ca8.jpg"
+  },
+  {
+   "id": "the-king-of-fighters-ex-neo-blood",
+   "title": "拳皇 EX: 新血",
+   "file": "the-king-of-fighters-ex-neo-blood.zip",
+   "sortOrder": 54,
+   "sha256": "ef578166e9501f11772cb7872ebac70359108756043a09925e5eb036d8532027",
+   "size": 8415616,
+   "zipSize": 4359330,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-112603-6276350d3383.jpg"
+  },
+  {
+   "id": "gyakuten-saiban-2",
+   "title": "逆转裁判2",
+   "file": "gyakuten-saiban-2.zip",
+   "sortOrder": 81,
+   "sha256": "f71f33262530e1a62f2888af28c857713c4c28d5f9cd05763b63ade12452b812",
+   "size": 10144316,
+   "zipSize": 5848370,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-114209-8d1186794e8d.jpg"
+  },
+  {
+   "id": "pokemon-odyssey",
+   "title": "宝可梦 奥德赛",
+   "file": "pokemon-odyssey.zip",
+   "sortOrder": 88,
+   "sha256": "b53e5f09306972f37d75f3e89f79a25fed75a3a011170eeffb096d0269e4bb20",
+   "size": 33554432,
+   "zipSize": 9376764,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-134803-7e56437fcf98.jpg"
+  },
+  {
+   "id": "double-dragon-advance",
+   "title": "双截龙Advance",
+   "file": "double-dragon-advance.zip",
+   "sortOrder": 111,
+   "sha256": "08d0e568c607aa9eb8f10725658202ab747097a6374e6a89ee77ff59de4b1d49",
+   "size": 4194304,
+   "zipSize": 1869507,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115605-78e3070af553.jpg"
+  },
+  {
+   "id": "spider-man-battle-for-new-york",
+   "title": "蜘蛛侠：纽约之战",
+   "file": "spider-man-battle-for-new-york.zip",
+   "sortOrder": 141,
+   "sha256": "1376791a5498dd44eb84d68b05887a38911802816000e1a6c95f21ea81d7db62",
+   "size": 17097216,
+   "zipSize": 7939479,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121505-9a136af10e46.jpg"
+  },
+  {
+   "id": "tales-of-phantasia-gba",
+   "title": "幻想传说",
+   "file": "tales-of-phantasia-gba.zip",
+   "sortOrder": 143,
+   "sha256": "344823edcaea6010281290a07fb0149c32d5897d8d998c87ab430cfbf79127c1",
+   "size": 8732672,
+   "zipSize": 5526024,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121546-08a44a936af2.jpg"
+  },
+  {
+   "id": "chessmaster",
+   "title": "国际象棋大师",
+   "file": "chessmaster.zip",
+   "sortOrder": 169,
+   "sha256": "adc7b798b909203e1b5535ffb5682a6997721ca8d3699aa33b75ddf3219f7490",
+   "size": 4194304,
+   "zipSize": 1630676,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104106-27241b8985b9.jpg"
+  },
+  {
+   "id": "pokemon-elysium",
+   "title": "宝可梦：极乐净土",
+   "file": "pokemon-elysium.zip",
+   "sortOrder": 175,
+   "sha256": "e896ca73780fa1aa3f08fb02b89edb107b5a9e7b6076ebc8ba1923d2fe2c294b",
+   "size": 16777216,
+   "zipSize": 6894816,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105007-b228c43e27df.webp"
+  },
+  {
+   "id": "pokemon-dark-worship",
+   "title": "宝可梦：黑暗崇拜",
+   "file": "pokemon-dark-worship.zip",
+   "sortOrder": 179,
+   "sha256": "930663704d1a84b93815d276703114e88785de94fcb3230d832ef07dc399f1d8",
+   "size": 33554432,
+   "zipSize": 15197162,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105426-b1ba95d510b8.webp"
+  },
+  {
+   "id": "mega-man-battle-network-2",
+   "title": "洛克人EXE 2",
+   "file": "mega-man-battle-network-2.zip",
+   "sortOrder": 185,
+   "sha256": "61a8324c5179f0f8f6b0078aaa1237ea7ac0b3c5a8370c5ba8136c513a22cf2d",
+   "size": 8388608,
+   "zipSize": 3981558,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105931-1e7d52b287a0.webp"
+  },
+  {
+   "id": "megaman-zero-4",
+   "title": "洛克人Zero 4",
+   "file": "megaman-zero-4.zip",
+   "sortOrder": 192,
+   "sha256": "61c344754f25f8ec56531731718d9b60e561662bc86e8589f4426493cf42aaec",
+   "size": 16777216,
+   "zipSize": 10284814,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110131-7ad6033ff281.webp"
+  },
+  {
+   "id": "mortal-kombat-tournament-edition",
+   "title": "真人快打：锦标赛版",
+   "file": "mortal-kombat-tournament-edition.zip",
+   "sortOrder": 194,
+   "sha256": "3a30e249c70c540d63ba9d641d08fe82cd73941cc39717a6a18bc356cb4a7c60",
+   "size": 16777216,
+   "zipSize": 12253184,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110451-21cc0c91d5b5.webp"
+  },
+  {
+   "id": "sonic-advance-2",
+   "title": "索尼克进化2",
+   "file": "sonic-advance-2.zip",
+   "sortOrder": 198,
+   "sha256": "f2b7a3329401a02706d87560f61da3e6da2ca42f2b9ae98a86d78e0529cb7260",
+   "size": 16777216,
+   "zipSize": 4520133,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110844-a58991972d21.webp"
+  },
+  {
+   "id": "dragon-ball-z-the-legacy-of-goku",
+   "title": "龙珠Z：悟空的遗产",
+   "file": "dragon-ball-z-the-legacy-of-goku.zip",
+   "sortOrder": 211,
+   "sha256": "269fe6686faa216567c7f1ce4c173a515d9b67450473daaa0d59fce26d8597e7",
+   "size": 8388608,
+   "zipSize": 4856074,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111535-ab51ffc9ff58.webp"
+  },
   {
    "id": "kou-dai-yao-guai-rong-he-wei-du-han-hua-ban",
    "title": "口袋妖怪融合维度汉化版[内置修改器]（简体中文）",
